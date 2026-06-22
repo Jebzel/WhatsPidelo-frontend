@@ -1,0 +1,9 @@
+# Documentación WhatsPidelo Merchant
+
+Leer en este orden:
+
+1. [WHATSPIDELO_MERCHANT_HANDOFF.md](./WHATSPIDELO_MERCHANT_HANDOFF.md) — bootstrap, rutas, bloqueantes backend
+2. [MAPA_NAVEGACION_PANTALLAS.md](./MAPA_NAVEGACION_PANTALLAS.md) — §5 L2, §6 L3, §7 L4
+3. [REQUISITOS_WHATSPIDELO.md](./REQUISITOS_WHATSPIDELO.md) — §6 L2, §7 L3, §14 API
+4. [DISENO_SISTEMA_ESTADO.md](./DISENO_SISTEMA_ESTADO.md) — design system BROU
+5. [PLAN_IMPLEMENTACION.md](./PLAN_IMPLEMENTACION.md) — Fases 3–5 merchant
